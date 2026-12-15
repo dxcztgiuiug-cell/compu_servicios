@@ -1,0 +1,438 @@
+/* CONFIGURACION GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ENCABEZADO */
+
+header {
+    background-color: #123456;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+.logo h1 {
+    font-size: 35px;
+    letter-spacing: 2px;
+}
+
+.logo p {
+    font-size: 16px;
+}
+
+.logo::before {
+    content: "CS";
+    display: block;
+    width: 65px;
+    height: 65px;
+    line-height: 65px;
+    margin: 0 auto 12px;
+    border: 3px solid white;
+    border-radius: 50%;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+/* NAVEGACION */
+
+nav {
+    background-color: #087e8b;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 15px;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
+
+/* CONTENEDOR PRINCIPAL */
+
+.contenedor {
+    display: flex;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 25px auto;
+    padding: 0 15px;
+}
+
+main {
+    width: 75%;
+}
+
+/* SECCIONES */
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+section h2 {
+    color: #123456;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #087e8b;
+    padding-bottom: 10px;
+}
+
+section h3 {
+    color: #087e8b;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+/* TARJETAS */
+
+.tarjetas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.tarjeta {
+    background-color: #f5f8fa;
+    border: 1px solid #d5dfe5;
+    border-radius: 8px;
+    padding: 20px;
+    flex: 1 1 200px;
+}
+
+.tarjeta h3 {
+    color: #123456;
+    margin-bottom: 10px;
+}
+
+.tarjeta a {
+    display: inline-block;
+    margin-top: 15px;
+    color: white;
+    background-color: #087e8b;
+    padding: 8px 12px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.tarjeta a:hover {
+    background-color: #123456;
+}
+
+/* BARRA LATERAL */
+
+aside {
+    width: 25%;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    height: fit-content;
+}
+
+aside h2 {
+    color: #123456;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+aside h3 {
+    color: #087e8b;
+    margin-top: 15px;
+}
+
+aside ul {
+    padding-left: 20px;
+}
+
+aside li {
+    margin: 10px 0;
+}
+
+aside a {
+    color: #087e8b;
+    text-decoration: none;
+}
+
+aside a:hover {
+    text-decoration: underline;
+}
+
+/* PIE DE PAGINA */
+
+footer {
+    background-color: #123456;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+footer h2 {
+    margin-bottom: 15px;
+}
+
+.copyright {
+    margin-top: 20px;
+    border-top: 1px solid #ffffff55;
+    padding-top: 15px;
+}
+
+/* DISEÑO PARA CELULARES */
+
+@media (max-width: 700px) {
+
+    .contenedor {
+        flex-direction: column;
+    }
+
+    main,
+    aside {
+        width: 100%;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .logo h1 {
+        font-size: 25px;
+    }
+
+}
+
+
+El lun, 14 dic 2026, 5:09 p. m., Daniel Ordoñez <danielordonezvargas110@gmail.com> escribió:
+
+/* CONFIGURACION GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ENCABEZADO */
+
+header {
+    background-color: #123456;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+.logo h1 {
+    font-size: 35px;
+    letter-spacing: 2px;
+}
+
+.logo p {
+    font-size: 16px;
+}
+
+.logo::before {
+    content: "CS";
+    display: block;
+    width: 65px;
+    height: 65px;
+    line-height: 65px;
+    margin: 0 auto 12px;
+    border: 3px solid white;
+    border-radius: 50%;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+/* NAVEGACION */
+
+nav {
+    background-color: #087e8b;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 15px;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
+
+/* CONTENEDOR PRINCIPAL */
+
+.contenedor {
+    display: flex;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 25px auto;
+    padding: 0 15px;
+}
+
+main {
+    width: 75%;
+}
+
+/* SECCIONES */
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+section h2 {
+    color: #123456;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #087e8b;
+    padding-bottom: 10px;
+}
+
+section h3 {
+    color: #087e8b;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+/* TARJETAS */
+
+.tarjetas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.tarjeta {
+    background-color: #f5f8fa;
+    border: 1px solid #d5dfe5;
+    border-radius: 8px;
+    padding: 20px;
+    flex: 1 1 200px;
+}
+
+.tarjeta h3 {
+    color: #123456;
+    margin-bottom: 10px;
+}
+
+.tarjeta a {
+    display: inline-block;
+    margin-top: 15px;
+    color: white;
+    background-color: #087e8b;
+    padding: 8px 12px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.tarjeta a:hover {
+    background-color: #123456;
+}
+
+/* BARRA LATERAL */
+
+aside {
+    width: 25%;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    height: fit-content;
+}
+
+aside h2 {
+    color: #123456;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+aside h3 {
+    color: #087e8b;
+    margin-top: 15px;
+}
+
+aside ul {
+    padding-left: 20px;
+}
+
+aside li {
+    margin: 10px 0;
+}
+
+aside a {
+    color: #087e8b;
+    text-decoration: none;
+}
+
+aside a:hover {
+    text-decoration: underline;
+}
+
+/* PIE DE PAGINA */
+
+footer {
+    background-color: #123456;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+footer h2 {
+    margin-bottom: 15px;
+}
+
+.copyright {
+    margin-top: 20px;
+    border-top: 1px solid #ffffff55;
+    padding-top: 15px;
+}
+
+/* DISEÑO PARA CELULARES */
+
+@media (max-width: 700px) {
+
+    .contenedor {
+        flex-direction: column;
+    }
+
+    main,
+    aside {
+        width: 100%;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .logo h1 {
+        font-size: 25px;
+    }
+
+}
